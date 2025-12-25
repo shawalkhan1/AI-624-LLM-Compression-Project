@@ -1,0 +1,45 @@
+{
+  "model_name": "INT8 Quantized (15% sparse + SmoothQuant + INT8)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 5791655918,
+  "sparsity_percent": 14.050182594139352,
+  "model_size_mb": 6676.508056640625,
+  "wikitext2_ppl": 5.746907711029053,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is one of the most visited cities in the world, with its many attractions and rich history. pa\u017adziernik 2018\nThe capital of France is one of the most visited cities in the world, with its many attractions and rich history",
+      "tokens_generated": 50,
+      "time_ms": 1620.2699220157228
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical methods to give computers the ability to \"learn\" (i. Einzelnen Projekten, die sich mit dem Thema \"Machine Learning\" befassen, werden durch die Webseite der TU Dresden angemeldet",
+      "tokens_generated": 50,
+      "time_ms": 1589.4475509994663
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. Hinweis: Diese Seite ist noch nicht vollst\u00e4ndig \u00fcbersetzt.\nThe quick brown fox jumps over the lazy dog. Hinweis: Diese Seite ist noch nicht vollst\u00e4ndig \u00fcbersetzt.\nThe",
+      "tokens_generated": 50,
+      "time_ms": 1575.8283429895528
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the world has been ravaged by a virus that has killed millions worldwide. nobody knows what caused the virus, and the only people immune are children under the age of 10. The virus has a 99% mortality rate",
+      "tokens_generated": 50,
+      "time_ms": 1571.7607749975286
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity is one of the greatest scientific achievements of the modern era. pr\u00fcfen Sie Ihren Wissen mit unseren Aufs\u00e4tzen und Aufklarungen. 1. The theory of relativity is one of the greatest scientific achievements",
+      "tokens_generated": 50,
+      "time_ms": 1584.8250279668719
+    }
+  ],
+  "avg_inference_time_ms": 1588.4263237938285,
+  "tokens_per_second": 31.47769540898757,
+  "memory_allocated_mb": 6689.8232421875,
+  "peak_memory_mb": 7394.9873046875,
+  "timestamp": "2025-12-25T16:41:42.047186"
+}

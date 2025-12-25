@@ -1,0 +1,17 @@
+% LaTeX table: for inclusion in ICML paper
+\begin{table}[ht]
+\centering
+\caption{Summary metrics for evaluated models: sparsity, model size, WikiText-2 PPL, latency, throughput, and peak memory.}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Sparsity (\%) & Size (MB) & Wikitext-2 PPL & Latency (ms) & Tokens/s & Peak mem (MB) \\
+\midrule
+Base & 0.00017 & 12852.51 & 5.5236 & 960.02 & 52.08 & 13564.57 \\
+Pruned (5% target) & 14.0432 & 12852.51 & 5.6442 & 868.04 & 53.68 & 13564.57 \\
+Smoothed & 14.0432 & 12852.51 & 5.6441 & 933.30 & 53.57 & 13564.57 \\
+INT8 & 14.0502 & 6676.51 & 5.7469 & 1588.43 & 31.48 & 7394.99 \\
+INT4 & 0.02770 & 3588.51 & 5.7464 & 724.63 & 62.65 & 4401.74 \\
+\bottomrule
+\end{tabular}
+\label{tab:icml_summary}
+\end{table}

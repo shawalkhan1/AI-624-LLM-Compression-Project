@@ -1,0 +1,45 @@
+{
+  "model_name": "INT4 Quantized (15% sparse + SmoothQuant + INT4)",
+  "total_parameters": 3500412928,
+  "non_zero_parameters": 3499443326,
+  "sparsity_percent": 0.027699646297272503,
+  "model_size_mb": 3588.508056640625,
+  "wikitext2_ppl": 5.746405601501465,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is Paris, and the country has a rich cultural heritage, as well as some of the best universities in the world. everybody knows the Eiffel Tower, the Louvre and the Notre Dame. But what you may not know is that",
+      "tokens_generated": 50,
+      "time_ms": 807.2929350310005
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical methods to give computers the ability to \"learn\" (i. Begriffe aus der Informatik. The concept of machine learning is still new and very popular. Machine learning is a subfield of computer science that uses statistical techniques",
+      "tokens_generated": 50,
+      "time_ms": 800.4344910150394
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. \u0441\u0430\u0432\u0435\u0437\u043d\u0438 \u0440\u0435\u043a\u043e\u0440\u0434.\nThe quick brown fox jumps over the lazy dog.",
+      "tokens_generated": 27,
+      "time_ms": 436.71246501617134
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the world is ravaged by a virus that has a 100% mortality rate. Hinweis: This is a work of fiction.\nWir leben im Jahr 2025, als eine hochvirulente Krank",
+      "tokens_generated": 50,
+      "time_ms": 790.4019459965639
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity is a theory of spacetime. Hinweis: Die Abfrage \u201eTheory of relativity\u201c liefert mehrere Ergebnisse. The theory of relativity is a theory of spacetime.\nThe Theory Of Relativity Theories From Space From space",
+      "tokens_generated": 50,
+      "time_ms": 788.2834289921448
+    }
+  ],
+  "avg_inference_time_ms": 724.625053210184,
+  "tokens_per_second": 62.65309182848709,
+  "memory_allocated_mb": 3695.10205078125,
+  "peak_memory_mb": 4401.74462890625,
+  "timestamp": "2025-12-25T16:42:02.743112"
+}

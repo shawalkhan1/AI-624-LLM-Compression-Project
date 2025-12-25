@@ -1,0 +1,45 @@
+{
+  "model_name": "Pruned Model (15% sparse)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 5792125439,
+  "sparsity_percent": 14.043214769256524,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 6.293275833129883,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is one of the most visited cities in the world. styczniowek.pl\nParis is one of the most visited cities in the world. It is also one of the most beautiful and interesting cities in the world.\nThe city of Paris",
+      "tokens_generated": 50,
+      "time_ms": 930.5076629971154
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical techniques to give computers the ability to \u201clearn\u201d (i. Hinweis: Die folgende Einf\u00fchrung ist mit dem Buch Machine Learning des MIT-Professors und Autoren der MIT Press The Elements of",
+      "tokens_generated": 50,
+      "time_ms": 930.6332699925406
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. Hinweis: Die Quelle des Textes ist Wikipedia, der freie Enzyklop\u00e4die.\nThe quick brown fox jumps over the lazy dog. Hinweis: Die Quelle des Textes ist Wikipedia",
+      "tokens_generated": 50,
+      "time_ms": 929.0311910008313
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the world's economy is in a dire state.();`\n\n`\n\n\\begin{code}\n.\n.\n.\n\nfunction getCurrency() {\n    return (function() {\n        var i, j,",
+      "tokens_generated": 50,
+      "time_ms": 930.5841930035967
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity (German: Relativit\u00e4tstheorie, RT) is a theory of physics postulating that the fundamental laws of nature are the same for all observers, regardless of their relative motion or their state of rest. \u0444\u0435\u0432\u0440\u0443\u0430\u0440\u0438",
+      "tokens_generated": 50,
+      "time_ms": 927.8484759997809
+    }
+  ],
+  "avg_inference_time_ms": 929.720958598773,
+  "tokens_per_second": 53.779577127482845,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5458984375,
+  "timestamp": "2025-12-20T18:29:24.823617"
+}

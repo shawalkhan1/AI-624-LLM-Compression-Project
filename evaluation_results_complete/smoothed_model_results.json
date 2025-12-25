@@ -1,0 +1,45 @@
+{
+  "model_name": "Smoothed Model (15% sparse + SmoothQuant)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 5792125439,
+  "sparsity_percent": 14.043214769256524,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 5.644117832183838,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is a city of contrasts, from the gilded Paris Opera to the shabby cafes of Montmartre, from the elegant Champs-Elysees to the working-class suburbs of the banlieues.",
+      "tokens_generated": 50,
+      "time_ms": 937.6337170251645
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical methods to give computer systems the ability to \"learn\" (i. Unterscheidung: maschinelles Lernen, maschinelles Lernen mit maschineller Lernweise, maschinelles Lernen mit mas",
+      "tokens_generated": 50,
+      "time_ms": 931.5503289690241
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. Einzeln, in der 1. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. 2. The quick brown fox jumps over the",
+      "tokens_generated": 50,
+      "time_ms": 930.7324290275574
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, a young programmer named Keiichi Batou (Susumu Fujita) and his colleagues are asked by their company to develop a new robotic system that will be capable of passing for human. Einzeln, a new kind of A",
+      "tokens_generated": 50,
+      "time_ms": 934.4891540240496
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity is one of the most important theories in modern physics, developed by Albert Einstein in 1905. Hinweis: Bei der Betrachtung der Relativit\u00e4tstheorie werden verschiedene Koordinatensysteme verwendet. Relativity",
+      "tokens_generated": 50,
+      "time_ms": 932.0758850080892
+    }
+  ],
+  "avg_inference_time_ms": 933.296302810777,
+  "tokens_per_second": 53.57355413218363,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5703125,
+  "timestamp": "2025-12-25T16:41:12.946514"
+}

@@ -1,0 +1,57 @@
+{
+  "base_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 6738404491,
+    "sparsity_percent": 0.00016509815710364162,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 5.5235772132873535,
+    "avg_inference_time_ms": 960.0179846049286,
+    "tokens_per_second": 52.082357624348305,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5703125
+  },
+  "pruned_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 5792125439,
+    "sparsity_percent": 14.043214769256524,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 5.644235134124756,
+    "avg_inference_time_ms": 868.036413192749,
+    "tokens_per_second": 53.68438384813747,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5703125
+  },
+  "smoothed_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 5792125439,
+    "sparsity_percent": 14.043214769256524,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 5.644117832183838,
+    "avg_inference_time_ms": 933.296302810777,
+    "tokens_per_second": 53.57355413218363,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5703125
+  },
+  "int8_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 5791655918,
+    "sparsity_percent": 14.050182594139352,
+    "model_size_mb": 6676.508056640625,
+    "wikitext2_ppl": 5.746907711029053,
+    "avg_inference_time_ms": 1588.4263237938285,
+    "tokens_per_second": 31.47769540898757,
+    "memory_allocated_mb": 6689.8232421875,
+    "peak_memory_mb": 7394.9873046875
+  },
+  "int4_model": {
+    "total_parameters": 3500412928,
+    "non_zero_parameters": 3499443326,
+    "sparsity_percent": 0.027699646297272503,
+    "model_size_mb": 3588.508056640625,
+    "wikitext2_ppl": 5.746405601501465,
+    "avg_inference_time_ms": 724.625053210184,
+    "tokens_per_second": 62.65309182848709,
+    "memory_allocated_mb": 3695.10205078125,
+    "peak_memory_mb": 4401.74462890625
+  }
+}

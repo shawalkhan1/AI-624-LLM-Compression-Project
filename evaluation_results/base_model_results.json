@@ -1,0 +1,45 @@
+{
+  "model_name": "Base Model (Llama-2-7B)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 6738404491,
+  "sparsity_percent": 0.00016509815710364162,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 6.16561222076416,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is the most visited city in the world. It is also one of the most beautiful cities in the world. The French capital is located in the north-central part of the country. It is surrounded by forests and mountains. It is situated on the",
+      "tokens_generated": 50,
+      "time_ms": 1028.2816340040881
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that allows computers to learn without being explicitly programmed. Machine learning algorithms build a mathematical model of sample data, known as \u201ctraining data\u201d, in order to make predictions or decisions without being explicitly programmed to do so. Machine learning algorithms",
+      "tokens_generated": 50,
+      "time_ms": 929.1707310039783
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog\nThe quick brown fox jumps over the lazy dog.\nThe quick brown fo",
+      "tokens_generated": 50,
+      "time_ms": 926.1518220009748
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the global economy is in crisis. The world\u2019s major nations have formed a new global governing body called the United Nations World Federation (UNWF). The UNWF is a democratic body that has the power to make laws and enforce",
+      "tokens_generated": 50,
+      "time_ms": 930.0486439897213
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity is the most important scientific theory of the 20th century. It has transformed our view of the world and of ourselves.\nThe theory of relativity is one of the most important scientific theories of the 20th century. It has",
+      "tokens_generated": 50,
+      "time_ms": 928.4742140007438
+    }
+  ],
+  "avg_inference_time_ms": 948.4254089999013,
+  "tokens_per_second": 52.71895873469286,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5458984375,
+  "timestamp": "2025-12-20T18:29:11.757853"
+}

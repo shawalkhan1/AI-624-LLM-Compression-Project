@@ -1,0 +1,45 @@
+{
+  "model_name": "Pruned Model (15% sparse)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 5792125439,
+  "sparsity_percent": 14.043214769256524,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 5.644235134124756,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is the city of Paris. everybody knows that. But you can't visit Paris without seeing the Eiffel Tower. It is the most iconic landmark in France and the most recognizable structure in the world.\nThe Eiffel Tower",
+      "tokens_generated": 50,
+      "time_ms": 937.0653149671853
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical techniques to give computers the ability to \"learn\" (i. nobody wants to get stuck in a conversation with a robot.) and they do not like to work in an environment where they are forced to do something against their will",
+      "tokens_generated": 50,
+      "time_ms": 931.7492719856091
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. pa\u017adziernik 16, 2014.\nThe quick brown fox jumps over the lazy dog.",
+      "tokens_generated": 33,
+      "time_ms": 611.5614390000701
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the world is on the brink of chaos. Einzeln, in kleinen Gruppen oder als Team m\u00fcssen Sie die Welt vor dem Untergang bewahren.\nIn the year 2025, the world is on the brink of",
+      "tokens_generated": 50,
+      "time_ms": 930.0768499961123
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity states that the laws of physics are the same for all non-accelerating observers and that the speed of light in a vacuum is the same for all observers, regardless of their relative speed or motion. kwietnia 1",
+      "tokens_generated": 50,
+      "time_ms": 929.7291900147684
+    }
+  ],
+  "avg_inference_time_ms": 868.036413192749,
+  "tokens_per_second": 53.68438384813747,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5703125,
+  "timestamp": "2025-12-25T16:40:51.132141"
+}

@@ -1,0 +1,35 @@
+{
+  "base_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 6738404491,
+    "sparsity_percent": 0.00016509815710364162,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 6.16561222076416,
+    "avg_inference_time_ms": 948.4254089999013,
+    "tokens_per_second": 52.71895873469286,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5458984375
+  },
+  "pruned_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 5792125439,
+    "sparsity_percent": 14.043214769256524,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 6.293275833129883,
+    "avg_inference_time_ms": 929.720958598773,
+    "tokens_per_second": 53.779577127482845,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5458984375
+  },
+  "smoothed_model": {
+    "total_parameters": 6738415616,
+    "non_zero_parameters": 5792125439,
+    "sparsity_percent": 14.043214769256524,
+    "model_size_mb": 12852.508056640625,
+    "wikitext2_ppl": 6.292932510375977,
+    "avg_inference_time_ms": 928.7883756012889,
+    "tokens_per_second": 53.833576424371664,
+    "memory_allocated_mb": 12860.63330078125,
+    "peak_memory_mb": 13564.5458984375
+  }
+}

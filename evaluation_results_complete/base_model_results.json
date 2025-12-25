@@ -1,0 +1,45 @@
+{
+  "model_name": "Base Model (Llama-2-7B)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 6738404491,
+  "sparsity_percent": 0.00016509815710364162,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 5.5235772132873535,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is a cosmopolitan city of the most beautiful European metropolis, with its 2.5 million inhabitants, it is one of the most visited cities in the world, with more than 30 million visitors every year.\nParis is a",
+      "tokens_generated": 50,
+      "time_ms": 1065.748918976169
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of artificial intelligence that has become very popular in the last few years. It is used in many different industries to make predictions and decisions based on data.\nMachine learning is a field of artificial intelligence that is used to develop computer programs that can learn",
+      "tokens_generated": 50,
+      "time_ms": 933.5806540329941
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox",
+      "tokens_generated": 50,
+      "time_ms": 937.3669979977421
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, the average human life span is 120 years, and most people are able to have their memories and consciousness backed up and downloaded into new bodies. The result is a society of immortal, physical perfection, free of",
+      "tokens_generated": 50,
+      "time_ms": 933.6260230047628
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity is one of the most important developments in modern physics, and yet it is often misrepresented as a theory of time travel.\nThe theory of relativity is one of the most important developments in modern physics, and yet it is",
+      "tokens_generated": 50,
+      "time_ms": 929.7673290129751
+    }
+  ],
+  "avg_inference_time_ms": 960.0179846049286,
+  "tokens_per_second": 52.082357624348305,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5703125,
+  "timestamp": "2025-12-25T16:40:25.898284"
+}

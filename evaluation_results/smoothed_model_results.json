@@ -1,0 +1,45 @@
+{
+  "model_name": "Smoothed Model (15% sparse + SmoothQuant)",
+  "total_parameters": 6738415616,
+  "non_zero_parameters": 5792125439,
+  "sparsity_percent": 14.043214769256524,
+  "model_size_mb": 12852.508056640625,
+  "wikitext2_ppl": 6.292932510375977,
+  "generation_samples": [
+    {
+      "prompt": "The capital of France is",
+      "generated": "The capital of France is a great place to visit, with plenty of things to do and see. sierpniu 2021, 08:01. The Louvre is one of the world's largest and most visited museums, and the",
+      "tokens_generated": 50,
+      "time_ms": 929.9019360041711
+    },
+    {
+      "prompt": "Machine learning is a field of",
+      "generated": "Machine learning is a field of computer science that uses statistical techniques to give computers the ability to \"learn\" without being explicitly programmed. Hinweis: Bevor Sie mit Ihrem ersten Kurs in Machine Learning beginnen, sollten Sie sich \u00fcber die Funktionsweise und",
+      "tokens_generated": 50,
+      "time_ms": 928.8687670050422
+    },
+    {
+      "prompt": "The quick brown fox",
+      "generated": "The quick brown fox jumps over the lazy dog. \u0431\u0440\u043e\u0458\u0430\u0447\u0430\nThe quick brown fox jumps over the lazy dog\nThe quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog. is available to",
+      "tokens_generated": 50,
+      "time_ms": 928.2153679960174
+    },
+    {
+      "prompt": "In the year 2025,",
+      "generated": "In the year 2025, a computer virus causes a drone to kill the President of the United States. \u0444\u0435\u0432\u0440\u0443\u0430\u0440\u0438 2021 \u0433.\nA drone strike in the United States kills the President of the United States and his Vice President. In",
+      "tokens_generated": 50,
+      "time_ms": 929.1136859974358
+    },
+    {
+      "prompt": "The theory of relativity",
+      "generated": "The theory of relativity states that the speed of light is a constant in a vacuum. Hinweis: In this section we will assume the reader has some background in special relativity and has already read the previous sections on special relativity.\nThe theory of relativity",
+      "tokens_generated": 50,
+      "time_ms": 927.8421210037777
+    }
+  ],
+  "avg_inference_time_ms": 928.7883756012889,
+  "tokens_per_second": 53.833576424371664,
+  "memory_allocated_mb": 12860.63330078125,
+  "peak_memory_mb": 13564.5458984375,
+  "timestamp": "2025-12-20T18:29:38.376702"
+}

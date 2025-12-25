@@ -1,0 +1,78 @@
+{
+  "model_info": {
+    "name": "Base (meta-llama/Llama-2-7b-hf)",
+    "total_parameters": 6738415616,
+    "trainable_parameters": 6738415616,
+    "model_size_mb": 12980.515625,
+    "dtype": "torch.float16"
+  },
+  "perplexity": {
+    "wikitext2_ppl": 12.182493960703473,
+    "ptb_ppl": Infinity
+  },
+  "latency": {
+    "ttft_ms": 22.673342667985708,
+    "prefill_time_ms": 22.673342667985708,
+    "decode_time_per_token_ms": 19.76703854424635,
+    "total_generation_time_ms": 991.2582313360568,
+    "tokens_generated": 50
+  },
+  "throughput": {
+    "tokens_per_second": 57.502675083134655,
+    "prefill_tokens_per_second": 308.7325985631512,
+    "decode_tokens_per_second": 50.58926746976334
+  },
+  "memory": {
+    "model_size_mb": 12980.515625,
+    "peak_memory_mb": 13613.681640625,
+    "allocated_memory_mb": 12988.6484375,
+    "reserved_memory_mb": 13712.0
+  },
+  "generation_quality": {
+    "sample_outputs": [
+      {
+        "prompt": "The meaning of life is",
+        "output": "The meaning of life is to be understood from the standpoint of the metaphysics of the Ultimate.\nThe meaning of life is to be understood from the standpoint of the metaphysics of the Ultimate. From the standpoint of the metaphysics of the Ultimate, the meaning of life is that life is for the sake of the Ultimate.\nIf we ask, \"What is the meaning of life?\" we are asking, \"What is the meaning of life, understood from",
+        "output_length": 106
+      },
+      {
+        "prompt": "In a groundbreaking scientific discovery,",
+        "output": "In a groundbreaking scientific discovery, a team of researchers led by Dr. Ramakrishna Rao of the Center for Cancer Research (CCR), has found that the body\u2019s immune system can be fooled into fighting cancer cells. This finding, which was published in the journal Nature, could have significant implications for the treatment of various types of cancer.\nThe researchers used a technique called immunotherapy to \u201ctrick\u201d the body\u2019s immune system into targeting and killing",
+        "output_length": 109
+      },
+      {
+        "prompt": "Once upon a time in a faraway land,",
+        "output": "Once upon a time in a faraway land, there was a kingdom that was ruled by a king and a queen. The king and the queen were very happy and lived together with their son.\nThe king and queen had a lot of money. They had everything they could have ever wished for. But they were not satisfied. They wanted more. They wanted to be the richest people in the world.\nSo the king and queen decided that they would get more money. They would do it by stealing other people\u2019s money. They",
+        "output_length": 111
+      },
+      {
+        "prompt": "The key principles of machine learning include",
+        "output": "The key principles of machine learning include the following:\nMachine learning, a branch of artificial intelligence, is a technology that enables computers to learn without being explicitly programmed.\nMachine learning algorithms can be classified into three major categories: supervised, unsupervised, and reinforcement.\nSupervised learning algorithms are the most commonly used in machine learning. These algorithms require a training dataset with labeled data, which is used to train the algorithm.\nUnsupervised learning algorithms are used when there is no labeled data",
+        "output_length": 108
+      },
+      {
+        "prompt": "Climate change is affecting our planet by",
+        "output": "Climate change is affecting our planet by causing changes in the weather, such as extreme heat, storms, droughts, floods, wildfires, and rising sea levels. Climate change is also causing changes in the Earth's ecosystems, such as the loss of forests and the decline of biodiversity.\nClimate change is a global problem that affects everyone. It is important to take action to reduce greenhouse gas emissions and to adapt to the changes that are already happening",
+        "output_length": 110
+      },
+      {
+        "prompt": "To write efficient code, one should",
+        "output": "To write efficient code, one should try to avoid the re-inventing of the wheel. So instead of reinventing the wheel, one should take advantage of the existing libraries. In this article, we will talk about the libraries that one can use to implement the logic behind the Ethereum blockchain.\nSmart Contracts are programs that run on the Ethereum blockchain. Ethereum comes with a Solidity language to write the smart contracts. To write smart contracts, one needs",
+        "output_length": 108
+      },
+      {
+        "prompt": "The history of artificial intelligence began",
+        "output": "The history of artificial intelligence began in antiquity, with myths, stories and rumors of artificial beings endowed with intelligence, and with artificial devices and automatic machines.\nFor many centuries, artificial intelligence research was focused on creating artificial general intelligence (AGI), which would be capable of doing any intellectual task that a human being can.\nIn 1950, Alan Turing proposed the Turing Test as a standard for determining whether or not a machine is intelligent.\nIn 19",
+        "output_length": 107
+      },
+      {
+        "prompt": "A healthy lifestyle consists of",
+        "output": "A healthy lifestyle consists of many factors. These include exercise, a balanced diet, proper sleep, and adequate rest.\nStudies have shown that a healthy lifestyle can reduce the risk of chronic diseases such as diabetes, hypertension, heart disease, and some cancers.\nWhen people lead a healthy lifestyle, they also tend to have better mental health.\nPeople who live a healthy lifestyle are also more likely to be satisfied",
+        "output_length": 109
+      }
+    ],
+    "avg_output_length": 108.5
+  },
+  "zero_shot_tasks": null,
+  "timestamp": "2025-12-20T22:20:35.654037"
+}
